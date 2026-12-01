@@ -1,3 +1,9 @@
+#TESTAR v2.8.20 (1-Dec-2026)
+- Bump org.seleniumhq.selenium:selenium-java from 4.52.0 to 4.54.0
+- Update devtools dependencies to v158
+- Update webdriver CI test settings for new fake bank SUT
+
+
 #TESTAR v2.8.19 (16-Nov-2026)
 - Bump org.seleniumhq.selenium:selenium-java from 4.51.0 to 4.52.0
 - Update devtools dependencies to v156

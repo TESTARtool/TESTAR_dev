@@ -27,7 +27,7 @@ Mode = Spy
 # Example format for the dimensions and position : 1920x1000+1680+0
 #################################################################
 SUTConnector = WEB_DRIVER
-SUTConnectorValue = "https://para.testar.org/"
+SUTConnectorValue = "https://ferpasri.github.io/fake-bank-sut/parabank/index.htm"
 
 #################################################################
 # Sequences
@@ -119,7 +119,7 @@ WebIgnoredAttributes = xpath
 ClickableClasses = 
 TypeableClasses = 
 DeniedExtensions = pdf;jpg;png;pfx;xml
-WebDomainsAllowed = para.testar.org
+WebDomainsAllowed = ferpasri.github.io
 WebPathsAllowed = .*cookies.htm.*|.*index.htm.*|.*overview.*|.*activity.*
 FollowLinks = true
 BrowserFullScreen = true
