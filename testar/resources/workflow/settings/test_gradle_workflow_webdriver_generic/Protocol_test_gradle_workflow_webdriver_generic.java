@@ -77,9 +77,9 @@ public class Protocol_test_gradle_workflow_webdriver_generic extends WebdriverPr
          *  WebDriver settings and features verification
          */
         // We want to test WebdriverProtocol.ensureWebDomainsAllowed (startSystem method)
-        // Then we don't include para.testar.org domain by default
-        Assert.collectionNotContains(settings.get(ConfigTags.WebDomainsAllowed), "para.testar.org");
-        Assert.collectionNotContains(webDomainsAllowed, "para.testar.org");
+        // Then we don't include ferpasri.github.io domain by default
+        Assert.collectionNotContains(settings.get(ConfigTags.WebDomainsAllowed), "ferpasri.github.io");
+        Assert.collectionNotContains(webDomainsAllowed, "ferpasri.github.io");
 
         // Check that WebDriver settings are correctly assigned to Webdriver features
         Assert.collectionContains(settings.get(ConfigTags.WebDomainsAllowed), "testar.org");
@@ -104,7 +104,7 @@ public class Protocol_test_gradle_workflow_webdriver_generic extends WebdriverPr
         SUT sut = super.startSystem();
 
         // Check if WebdriverProtocol.ensureWebDomainsAllowed feature works
-        Assert.collectionContains(webDomainsAllowed, "para.testar.org");
+        Assert.collectionContains(webDomainsAllowed, "ferpasri.github.io");
 
         return sut;
     }

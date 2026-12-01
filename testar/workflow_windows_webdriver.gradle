@@ -3,7 +3,7 @@
  */
 
 // Verify that TESTAR correctly executes webdriver
-// To be sure, connect to para.testar.org and detect .*[fF]orums.* suspicious tag ValuePattern
+// To be sure, connect to ferpasri.github.io and detect .*[fF]orums.* suspicious tag ValuePattern
 // Also, test the state model for web applications
 task runTestWebdriverSuspiciousTagStateModel(type: Exec, dependsOn: createDatabaseOrientDB) {
 	// Read command line output
@@ -30,7 +30,7 @@ task runTestWebdriverSuspiciousTagStateModel(type: Exec, dependsOn: createDataba
     }
 }
 
-// Connect to para.testar.org to detect the browser console error message
+// Connect to ferpasri.github.io to detect the browser console error message
 // And also add the extended oracle to detect the accessibility warning of an image without alternative text
 task runTestWebdriverParabankConsoleErrorAndAccessibilityWarning(type: Exec) {
     // Read command line output
@@ -56,7 +56,7 @@ task runTestWebdriverParabankConsoleErrorAndAccessibilityWarning(type: Exec) {
     }
 }
 
-// Connect to para.testar.org to test the login welcome message
+// Connect to ferpasri.github.io to test the login welcome message
 task runTestWebdriverParabankLoginWelcome(type: Exec) {
     // Read command line output
     standardOutput = new ByteArrayOutputStream()
@@ -76,7 +76,7 @@ task runTestWebdriverParabankLoginWelcome(type: Exec) {
     }
 }
 
-// Connect to para.testar.org and use form filling to login
+// Connect to ferpasri.github.io and use form filling to login
 task runTestWebdriverParabankFormFilling(type: Exec) {
 	// Read command line output
     standardOutput = new ByteArrayOutputStream()
@@ -96,7 +96,7 @@ task runTestWebdriverParabankFormFilling(type: Exec) {
     }
 }
 
-// Interact with para.testar.org executing webdriver remote actions
+// Interact with ferpasri.github.io executing webdriver remote actions
 task runTestWebdriverParabankRemoteActions(type: Exec) {
 	// Read command line output
     standardOutput = new ByteArrayOutputStream()
@@ -158,7 +158,7 @@ task runTestWebdriverUnreplayable(type: Exec) {
 
 // Using Firefox
 // Verify that TESTAR correctly executes webdriver
-// To be sure, connect to para.testar.org and detect .*[fF]orums.* suspicious tag ValuePattern
+// To be sure, connect to ferpasri.github.io and detect .*[fF]orums.* suspicious tag ValuePattern
 // Also, test the state model for web applications
 task runTestFirefoxWebdriverSuspiciousTagStateModel(type: Exec, dependsOn: createDatabaseOrientDB) {
 	// Read command line output
@@ -166,7 +166,7 @@ task runTestFirefoxWebdriverSuspiciousTagStateModel(type: Exec, dependsOn: creat
     group = 'test_testar_workflow'
     description ='runTestFirefoxWebdriverSuspiciousTagStateModel'
     workingDir 'target/install/testar/bin'
-    commandLine 'cmd', '/c', 'testar sse=test_gradle_workflow_webdriver_generic SUTConnectorValue=" ""C:\\\\Program Files\\\\Mozilla Firefox\\\\firefox.exe"" ""https://para.testar.org/parabank/cookies.htm"" " AlwaysCompile=true ApplicationName="firefox_webdriver_suspicious_state_model" TagsForSuspiciousOracle="NotExist;ValuePattern" SuspiciousTags=".*[fF]orums.*" ShowVisualSettingsDialogOnStartup=false Mode=Generate Sequences=1 SequenceLength=2'
+    commandLine 'cmd', '/c', 'testar sse=test_gradle_workflow_webdriver_generic SUTConnectorValue=" ""C:\\\\Program Files\\\\Mozilla Firefox\\\\firefox.exe"" ""https://ferpasri.github.io/fake-bank-sut/parabank/cookies.htm"" " AlwaysCompile=true ApplicationName="firefox_webdriver_suspicious_state_model" TagsForSuspiciousOracle="NotExist;ValuePattern" SuspiciousTags=".*[fF]orums.*" ShowVisualSettingsDialogOnStartup=false Mode=Generate Sequences=1 SequenceLength=2'
     doLast {
         String output = standardOutput.toString()
 
@@ -187,7 +187,7 @@ task runTestFirefoxWebdriverSuspiciousTagStateModel(type: Exec, dependsOn: creat
 
 // Using Edge
 // Verify that TESTAR correctly executes webdriver
-// To be sure, connect to para.testar.org and detect .*[fF]orums.* suspicious tag ValuePattern
+// To be sure, connect to ferpasri.github.io and detect .*[fF]orums.* suspicious tag ValuePattern
 // Also, test the state model for web applications
 task runTestEdgeWebdriverSuspiciousTagStateModel(type: Exec, dependsOn: createDatabaseOrientDB) {
 	// Read command line output
@@ -195,7 +195,7 @@ task runTestEdgeWebdriverSuspiciousTagStateModel(type: Exec, dependsOn: createDa
     group = 'test_testar_workflow'
     description ='runTestEdgeWebdriverSuspiciousTagStateModel'
     workingDir 'target/install/testar/bin'
-    commandLine 'cmd', '/c', 'testar sse=test_gradle_workflow_webdriver_generic SUTConnectorValue=" ""C:\\\\Program Files (x86)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe"" ""https://para.testar.org/parabank/cookies.htm"" " AlwaysCompile=true ApplicationName="edge_webdriver_suspicious_state_model" TagsForSuspiciousOracle="NotExist;ValuePattern" SuspiciousTags=".*[fF]orums.*" ShowVisualSettingsDialogOnStartup=false Mode=Generate Sequences=1 SequenceLength=2'
+    commandLine 'cmd', '/c', 'testar sse=test_gradle_workflow_webdriver_generic SUTConnectorValue=" ""C:\\\\Program Files (x86)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe"" ""https://ferpasri.github.io/fake-bank-sut/parabank/cookies.htm"" " AlwaysCompile=true ApplicationName="edge_webdriver_suspicious_state_model" TagsForSuspiciousOracle="NotExist;ValuePattern" SuspiciousTags=".*[fF]orums.*" ShowVisualSettingsDialogOnStartup=false Mode=Generate Sequences=1 SequenceLength=2'
     doLast {
         String output = standardOutput.toString()
 

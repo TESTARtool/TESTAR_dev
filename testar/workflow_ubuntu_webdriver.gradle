@@ -3,7 +3,7 @@
  */
  
 // Verify that TESTAR correctly executes webdriver
-// To be sure, connect to para.testar.org and detect .*[fF]orums.* suspicious tag ValuePattern
+// To be sure, connect to ferpasri.github.io and detect .*[fF]orums.* suspicious tag ValuePattern
 // Also, test the state model for web applications
 task runTestWebdriverSuspiciousTagStateModelUbuntu(type: Exec, dependsOn: createDatabaseOrientDB) {
 	// Read command line output
@@ -11,7 +11,7 @@ task runTestWebdriverSuspiciousTagStateModelUbuntu(type: Exec, dependsOn: create
     group = 'test_testar_workflow'
     description ='runTestWebdriverSuspiciousTagStateModelUbuntu'
     workingDir 'target/install/testar/bin'
-    commandLine 'bash', '-c', './testar sse=test_gradle_workflow_webdriver_generic SUTConnectorValue=" ""https://para.testar.org/parabank/cookies.htm"" " FlashFeedback=false AlwaysCompile=true ApplicationName="webdriver_suspicious_state_model" TagsForSuspiciousOracle="NotExist;ValuePattern" SuspiciousTags=".*[fF]orums.*" ShowVisualSettingsDialogOnStartup=false Mode=Generate Sequences=1 SequenceLength=2'
+    commandLine 'bash', '-c', './testar sse=test_gradle_workflow_webdriver_generic SUTConnectorValue=" ""https://ferpasri.github.io/fake-bank-sut/parabank/cookies.htm"" " FlashFeedback=false AlwaysCompile=true ApplicationName="webdriver_suspicious_state_model" TagsForSuspiciousOracle="NotExist;ValuePattern" SuspiciousTags=".*[fF]orums.*" ShowVisualSettingsDialogOnStartup=false Mode=Generate Sequences=1 SequenceLength=2'
     doLast {
         String output = standardOutput.toString()
 
