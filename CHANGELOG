@@ -1,3 +1,9 @@
+#TESTAR v2.8.21 (15-Dec-2026)
+- Bump io.appium:java-client from 11.0.0 to 11.1.0
+- Bump io.github.bonigarcia:webdrivermanager from 6.4.0 to 6.4.1
+- Bump org.seleniumhq.selenium:selenium-java from 4.54.0 to 4.55.0
+
+
 #TESTAR v2.8.20 (1-Dec-2026)
 - Bump org.seleniumhq.selenium:selenium-java from 4.52.0 to 4.54.0
 - Update devtools dependencies to v158
